@@ -37,7 +37,7 @@
 * 수정
 * 수정 요청
 
-### Ingredient ](https://)
+### Ingredient
 * 검색
     * Dummy Data 넣어두기
 * 자동 완성
@@ -52,8 +52,6 @@
 | -       | -------- | -------- | -------- |
 |  Goal   | Text     | Text     | Text     |
 |Issue day| (월) BackLog: 1.5 Hr<br>(수) 광복절<br>(금) 배민세션/리뷰: 4 Hr  | (금) 리뷰: 2 Hr | (월) Tech HR: 1 Hr  |
-
-![image alt](https://gifer.com/i/39Cg.gif =580x)
 
 # 개발 프로세스
 

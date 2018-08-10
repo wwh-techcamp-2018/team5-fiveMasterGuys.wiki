@@ -1,14 +1,22 @@
-## Coding Convention
-#### Common
-- 변수명은 camelCase
-- 클래스와 함수 단위는 의도가 명확하고, 책임 영역이 명확하게
-- **index, flag성 field 변수 지양 바람**
 
-#### API
+## Git Commit Convention
+* 커밋은 최소한의 파일 변화단위로 진행
+* Intelli IDEA 아래 옵션 체크 
+    * **Reformat Code** (command + option + l)
+    * **Optimize Import** (ctrl + option + o)
+* 기본적으로 [Udacity style](https://udacity.github.io/git-styleguide/)을 따른다.
+* 영어로 작성하되 본문은 bullet 형식.
+
+## Coding Convention
+
+### API
 - [Swagger2 도입](https://swagger.io/)
 - Request/Response DTO 객체를 정의해 사용한다.
 
-#### 공통 컨벤션
+### 공통 컨벤션
+- 변수명은 camelCase
+- 클래스와 함수 단위는 의도가 명확하고, 책임 영역이 명확하게
+- **index, flag성 field 변수 지양 바람**
 - Control Flow의 Body는 반드시 Block으로 감싼다.
 ```javascript
     if (condition) {
@@ -16,11 +24,11 @@
     }
 ```
 
-#### Java
+### Java
 - **Stream API 적극 사용**
 - [Lombok 사용](http://kwonnam.pe.kr/wiki/java/lombok) 
 
-#### JavaScript
+### JavaScript
 - ES6 (ES2015+) 사용
 - 가능한 Class로 만들기
 - [Destructuring Assignment 사용](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)
@@ -57,11 +65,3 @@
 ```
 
 - 세미콜론 붙이기
-
-## Git Commit Convention
-* 커밋은 최소한의 파일 변화단위로 진행
-* Intelli IDEA 아래 옵션 체크 
-    * **Reformat Code** (command + option + l)
-    * **Optimize Import** (ctrl + option + o)
-* 기본적으로 [Udacity style](https://udacity.github.io/git-styleguide/)을 따른다.
-* 영어로 작성하되 본문은 bullet 형식.

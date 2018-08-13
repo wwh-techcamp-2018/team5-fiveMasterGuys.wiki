@@ -15,9 +15,15 @@
 * Feature Branch는 `feature/create-user` 과 같은 형식으로 작성
 * Feature 단위로 Pull request를 생성
 
-## 진행상황 공유
-* [Trello 활용](https://trello.com/b/MpBpC7kH/recipehub)
-* 벽에다가 진행 상황 포스트잇으로 붙이기
+# Rules
+## Team Rule
+ - 매주 월요일은 스프린트 회의
+ - 매주 금요일 마감은 데모, 회고
+ - 데일리 미팅은 매일 시작 시간마다 10분 내로 끝내기(포스트잇 사용)
+ - 기능 하나를 맡으면 해당 기능에 대한 프론트엔드에서 백엔드까지 모두 구현해야 한다
+ - 별 일 없으면 점심 같이 먹기
+ - 야근은 유동적 (1인은 마음대로, 2인 이상은 합의 하에)
+ - 새로운 라이브러리 썼으면 Daily meeting시 공유하기
 
 ## Pair Rule
 * Pair 5분 * 3 Set = 45 min //  Rest = 15 min  (1SET = 1 hr)

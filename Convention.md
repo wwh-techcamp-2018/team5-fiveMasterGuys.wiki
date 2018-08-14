@@ -14,30 +14,6 @@
 ### API
 - [Swagger2 도입](https://swagger.io/)
 - Request/Response DTO 객체를 정의해 사용한다.
-- Response DTO는 다음과 같이 정의한다.
-```
-{
-	“data”: [
-		{
-			…
-		}, 
-		{
-			…
-		}
-	],
-	“error”: [
-		{
-			“field”: “email”,
-			“message”: “asdf”
-		},
-		{
-			“field”: “email”,
-			“message”: “asdf”
-		}  // 에러 발생했을 때만 포함
-	],
-	“message”: “” // 성공시 필요한 메세지 있을시 첨부
-}
-```
 
 ### 공통 컨벤션
 - 변수명은 camelCase

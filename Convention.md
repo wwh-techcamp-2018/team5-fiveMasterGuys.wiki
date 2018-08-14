@@ -6,8 +6,9 @@
     * **Optimize Import** (ctrl + option + o)
 * 기본적으로 [Udacity style](https://udacity.github.io/git-styleguide/)을 따른다.
 * 영어로 작성하되 본문은 bullet 형식.
+* Issue Number는 Footer에 명시.
 * PR convention  
-  `[#issue number] feat: Udacity style`
+  `feat: Udacity style`
   
 ## Coding Convention
 
